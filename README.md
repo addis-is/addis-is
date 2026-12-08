@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**addis-is/addis-is** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Addis 👋
 
-Here are some ideas to get you started:
+### Information Systems & Business Management Student
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in how technology and business work together to solve real-world problems.
+
+🌱 **Currently Learning**
+- Python Programming
+- HTML & CSS
+- SQL and Database Management
+- Linux Fundamentals
+
+💡 **Areas of Interest**
+- Business Analysis
+- Software Development
+- Information Systems
+- Database Management
+
+🎯 **My Goals**
+- Build practical projects.
+- Improve my technical skills.
+- Solve real-world business problems.
+- Grow as a technology professional.
+
+---
+
+*Learning by doing. Building step by step.*
